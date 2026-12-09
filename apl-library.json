@@ -1,20 +1,20 @@
 {
-  "name": "c2cciutils",
-  "package": "c2cciutils",
-  "version": "1.0.0",
-  "title": "مكتبة c2cciutils — مكتبة c2cciutils للغة APL للغة APL",
-  "description": "مكتبة c2cciutils للغة APL. كلمات عربية للغة APL تلف حزمة c2cciutils.",
-  "entry": "c2cciutils_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "c2cciutils"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "c2cciutils"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-c2cciutils"
+ "name": "c2cciutils",
+ "package": "c2cciutils",
+ "version": "1.0.0",
+ "title": "مكتبة c2cciutils للغة APL",
+ "description": "مكتبة c2cciutils للغة APL. كلمات عربية للغة APL تلف حزمة c2cciutils.",
+ "entry": "c2cciutils_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "c2cciutils"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "c2cciutils"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-c2cciutils"
 }
